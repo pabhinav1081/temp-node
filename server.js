@@ -1,0 +1,5 @@
+const names =require('./app')
+const sayhi = require('./function')
+sayhi("abhinav")
+console.log(names)
+sayhi(names.john)
